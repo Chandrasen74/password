@@ -3,7 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/password/  
 **Repository:** https://github.com/Chandrasen74/password
 
+![Demo GIF of password](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of password](screenshot.png)
+
+
+</details>
 
 ## Overview
 `password` is a Node.js/TypeScript/React project.
